@@ -156,10 +156,11 @@ Refer to the full [API Documentation](#).
    - Push code to a dedicated branch, e.g., `deployment`.
    - Follow the deployment steps on Nimbus.
    - Test the deployment by verifying endpoints and frontend access.
-
+![Flowchart ](https://ibb.co/qkZhLWf)
 ---
 ### **11. FlowChart**
 Here is a flowchart illustrating the **Admin Dashboard (MERN Stack)** project:
+
 
 1. **Frontend (React)**: Users interact with the dashboard interface, performing actions like CRUD operations through forms and buttons.
 
