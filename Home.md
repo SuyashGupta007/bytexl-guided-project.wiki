@@ -158,8 +158,20 @@ Refer to the full [API Documentation](#).
    - Test the deployment by verifying endpoints and frontend access.
 
 ---
+### **11. FlowChart**
+Here is a flowchart illustrating the **Admin Dashboard (MERN Stack)** project:
 
-### **11. Project Resources**
+1. **Frontend (React)**: Users interact with the dashboard interface, performing actions like CRUD operations through forms and buttons.
+
+2. **API Requests (Axios)**: These actions trigger HTTP requests sent to the backend for data management.
+
+3. **Backend (Express Server)**: The server processes requests through specific routes and controllers, implementing CRUD logic and handling errors through middleware.
+
+4. **Database (MongoDB)**: Data is stored, retrieved, and managed via Mongoose models, completing the cycle of data flow in the application.
+
+This flowchart visually represents the main components and their connections in this project.
+
+### **12. Project Resources**
 
 - [MERN Stack Documentation](https://mern.io/)
 - [MongoDB Atlas Guide](https://www.mongodb.com/atlas)
@@ -168,13 +180,13 @@ Refer to the full [API Documentation](#).
 
 ---
 
-### **12. Certificate of Completion**
+### **13. Certificate of Completion**
 
 After finishing the project and passing the final assessment quiz (80% or higher), you’ll receive a **certificate of completion** showcasing your MERN stack proficiency!
 
 ---
 
-### **13. Frequently Asked Questions (FAQ)**
+### **14. Frequently Asked Questions (FAQ)**
 
 **Q1: What if my MongoDB connection fails?**
 - **A:** Double-check your MongoDB URI and ensure network access settings in MongoDB Atlas are correct.
