@@ -152,10 +152,7 @@ Refer to the full [API Documentation](#).
    - Move production configurations to `.env`.
    - Set up MongoDB Atlas if deploying with cloud database access.
 
-**2. Deploying to Nimbus**
-   - Push code to a dedicated branch, e.g., `deployment`.
-   - Follow the deployment steps on Nimbus.
-   - Test the deployment by verifying endpoints and frontend access.
+
 ![Flowchart ](https://ibb.co/qkZhLWf)
 ---
 ### **11. FlowChart**
